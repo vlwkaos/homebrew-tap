@@ -1,14 +1,14 @@
 class Wsx < Formula
   desc "Project-first terminal workspace manager for Git worktrees"
   homepage "https://github.com/vlwkaos/wsx"
-  url "https://github.com/vlwkaos/wsx/releases/download/v0.41.0/wsx-0.41.0-darwin-universal.tar.gz"
-  sha256 "5fd25cdb5315acbe1ba585f9f9951bcc3a8cadce3f917307a0c4d9d0a721173f"
+  url "https://github.com/vlwkaos/wsx/releases/download/v0.43.0/wsx-0.43.0-darwin-universal.tar.gz"
+  sha256 "265ef2fd099f7d08517b239b828b0ccac94caa3b39d781ec5c8b3ca42eb5ccab"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/vlwkaos/wsx/releases/download/v0.41.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "e6104529ffbed5cf45c0a591e9142789f6fdd6ee65dc62130d5470c76475b707"
-    sha256 cellar: :any_skip_relocation, sequoia:       "f886ece1904749beb53eb548b456d0ee0a23d8803fda9290d004813f4e790318"
+    root_url "https://github.com/vlwkaos/wsx/releases/download/v0.43.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "1b284e012e47839318e12565d639ccb50a42a6c2cf85639453b9c508669f4c5c"
+    sha256 cellar: :any_skip_relocation, sequoia:       "535e4548747ae1ac5059ee9693f456c1f32544db5e638097191b14a1487d2dc0"
   end
 
   def install
