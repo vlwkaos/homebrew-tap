@@ -1,14 +1,14 @@
 class Ir < Formula
   desc "Local markdown semantic search with hybrid BM25+vector retrieval and LLM reranking"
   homepage "https://github.com/vlwkaos/ir"
-  url "https://github.com/vlwkaos/ir/releases/download/v0.19.4/ir-0.19.4-darwin-universal.tar.gz"
-  version "0.19.4"
-  sha256 "745a09cd545cc10dcdc5ebcc7de3b9af9bdad4e9cccb97cda098f4184bb2d51e"
+  url "https://github.com/vlwkaos/ir/releases/download/v0.19.5/ir-0.19.5-darwin-universal.tar.gz"
+  version "0.19.5"
+  sha256 "cb39c44b2fc3d3c7e9a662cca93a1a3c9dc24c5abcf7c11c8ef69d96a4b053d3"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/vlwkaos/ir/releases/download/v0.19.4"
-    sha256 cellar: :any_skip_relocation, all: "1a9e51db4ebe8f32b0c57c3d2692632fca9412c6cfcfaec3c59ad1145dcfd7cd"
+    root_url "https://github.com/vlwkaos/ir/releases/download/v0.19.5"
+    sha256 cellar: :any_skip_relocation, all: "eb9be4cc6ad3c1970e3697794ca8ab715af75e87ac4fa8c002980cee53ae8b0a"
   end
 
   def install
